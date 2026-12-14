@@ -1,0 +1,12 @@
+.venv/
+.env
+.env.*
+__pycache__/
+*.py[cod]
+*.sqlite
+*.sqlite-*
+*.lock-journal
+state/
+.cache/
+.ruff_cache/
+*.log

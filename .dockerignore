@@ -1,0 +1,9 @@
+.git
+.venv
+.env*
+__pycache__
+*.sqlite*
+state
+.cache
+.ruff_cache
+*.log
